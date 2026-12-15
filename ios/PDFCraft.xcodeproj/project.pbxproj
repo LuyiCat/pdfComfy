@@ -1,0 +1,741 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05B9CDA778E702B7C0115901 /* AnnotationStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA761AE8194F51E05D7A4D36 /* AnnotationStore.swift */; };
+		06B6CA7D719FAB4978A67F45 /* PencilCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9197ADD936C8572FEF0DF153 /* PencilCanvasView.swift */; };
+		0CAE6FDA2B43DF6DE352F097 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD742E6A076BF323D80797AB /* LibraryView.swift */; };
+		1044D8D897E4C6CEBADC9C62 /* AtomicFileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF2CD78912116BD17DBA97CC /* AtomicFileStore.swift */; };
+		29197F9F47013188AC2F4E66 /* ThumbnailGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76FE4B9CA7F0231A4B75422B /* ThumbnailGenerator.swift */; };
+		2F26618227920327FBD2CD16 /* PDFCraftTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E76396C801EFA4DE6B053C09 /* PDFCraftTests.swift */; };
+		2FC1F062847643FE1C5961DD /* PDFKitReaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C9A5D906932C50EA266F35F /* PDFKitReaderView.swift */; };
+		3A04DED017CC1331D80728E8 /* PDFCraftUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 015998261C5775D25A1378D7 /* PDFCraftUITests.swift */; };
+		55FD30BACEC7A016B256BEB1 /* PDFAnnotationExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4954354A9C904077CC1EE26 /* PDFAnnotationExporter.swift */; };
+		58940D6E8EAC02905AE54623 /* PencilKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3D3A3BFFEAC467775725F6FF /* PencilKit.framework */; };
+		622BD4A6F4AAF5A4C19FF944 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E642E5D24338A1C71413D97F /* Assets.xcassets */; };
+		778604FAF0B517F29534E75E /* outline-sample.pdf in Resources */ = {isa = PBXBuildFile; fileRef = D0F782D908DE8068F30D5206 /* outline-sample.pdf */; };
+		79131E4AF45365BC4BBEA640 /* PageCoordinateMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50CACBC5AB9E005A7879BDA2 /* PageCoordinateMapper.swift */; };
+		7B0FCA081404CF5535D225CF /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = E7F0D558CD4D102BE71061FD /* Localizable.strings */; };
+		89338EA2F5DAF129D1D154C6 /* DocumentPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC96D5AFC9EDECD5AF0826AF /* DocumentPicker.swift */; };
+		89D1A39B694303742D99F59E /* PDFKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E5E671AA92C421256CD44429 /* PDFKit.framework */; };
+		9E210EFFDAD9F825A6DE3B58 /* UniformTypeIdentifiers.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E19E2D8B42926787510A2AF4 /* UniformTypeIdentifiers.framework */; };
+		A3E7A5A06C7D6DB1D6343BDB /* ReaderViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55DFD975A5E8D9131CDACCB0 /* ReaderViewModel.swift */; };
+		A6B23B6CC5800B91FD7DC9CE /* AnnotationDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = 348865821F951E9BA295A850 /* AnnotationDocument.swift */; };
+		A7B7F962238322275EC23F58 /* TextEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75DE38561D18CC591F707443 /* TextEditorSheet.swift */; };
+		B4B3B42D18931896C2CC483E /* ReaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 266E496FEE6182309E2C7E3E /* ReaderView.swift */; };
+		B6508F54B093158A8E72A61F /* outline-sample.pdf in Resources */ = {isa = PBXBuildFile; fileRef = D0F782D908DE8068F30D5206 /* outline-sample.pdf */; };
+		C219A5A084A73EA39620FBBA /* DocumentRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83F60102F9030AEB6F2FDD9A /* DocumentRecord.swift */; };
+		D04A3B539CF9CED520394F73 /* TestPDFGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC97FF9B7F80E817D7CBEF26 /* TestPDFGenerator.swift */; };
+		D1085FCCDE8DDB4FB98F4002 /* PKDrawingPDFConverter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 733059DB80C0661B2960AA83 /* PKDrawingPDFConverter.swift */; };
+		D3104FDAA2083B1A9FBD983E /* DocumentLibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03AF6F509D22D21E16151F02 /* DocumentLibraryStore.swift */; };
+		D45749D50BB696EA68775F9D /* DrawingTool.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC1969877287D25A0223EF80 /* DrawingTool.swift */; };
+		EA71B8CD6AB3C6C87F0F7B10 /* PDFCraftApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6092DDC9AC162BC98D96B3F8 /* PDFCraftApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		37B60F57262EBD4CD66A1352 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C60398D983E20388D6D5BAB6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AC6B39FC5ADF74B5E5505E83;
+			remoteInfo = PDFCraft;
+		};
+		ECD59AB9696A2013CC106299 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C60398D983E20388D6D5BAB6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AC6B39FC5ADF74B5E5505E83;
+			remoteInfo = PDFCraft;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		015998261C5775D25A1378D7 /* PDFCraftUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFCraftUITests.swift; sourceTree = "<group>"; };
+		03AF6F509D22D21E16151F02 /* DocumentLibraryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentLibraryStore.swift; sourceTree = "<group>"; };
+		1287C83D6017D42AD4ECC302 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		17CB6F1FEF2EE6D65A53D6F7 /* PDFCraftTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PDFCraftTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1FB41D56FF4E20A43AD741C0 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		263E824E1A4C9782317523D6 /* PDFCraftUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PDFCraftUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		266E496FEE6182309E2C7E3E /* ReaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderView.swift; sourceTree = "<group>"; };
+		348865821F951E9BA295A850 /* AnnotationDocument.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnnotationDocument.swift; sourceTree = "<group>"; };
+		3D3A3BFFEAC467775725F6FF /* PencilKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PencilKit.framework; path = System/Library/Frameworks/PencilKit.framework; sourceTree = SDKROOT; };
+		4C9A5D906932C50EA266F35F /* PDFKitReaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFKitReaderView.swift; sourceTree = "<group>"; };
+		50CACBC5AB9E005A7879BDA2 /* PageCoordinateMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageCoordinateMapper.swift; sourceTree = "<group>"; };
+		55DFD975A5E8D9131CDACCB0 /* ReaderViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderViewModel.swift; sourceTree = "<group>"; };
+		6092DDC9AC162BC98D96B3F8 /* PDFCraftApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFCraftApp.swift; sourceTree = "<group>"; };
+		733059DB80C0661B2960AA83 /* PKDrawingPDFConverter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PKDrawingPDFConverter.swift; sourceTree = "<group>"; };
+		75DE38561D18CC591F707443 /* TextEditorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextEditorSheet.swift; sourceTree = "<group>"; };
+		76FE4B9CA7F0231A4B75422B /* ThumbnailGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThumbnailGenerator.swift; sourceTree = "<group>"; };
+		8206191F7D28D18F5C08A933 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		83F60102F9030AEB6F2FDD9A /* DocumentRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentRecord.swift; sourceTree = "<group>"; };
+		9197ADD936C8572FEF0DF153 /* PencilCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PencilCanvasView.swift; sourceTree = "<group>"; };
+		969FFEBE9918BD6ED23DE3B1 /* PDFCraft.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PDFCraft.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AC96D5AFC9EDECD5AF0826AF /* DocumentPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentPicker.swift; sourceTree = "<group>"; };
+		BD742E6A076BF323D80797AB /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		D0F782D908DE8068F30D5206 /* outline-sample.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "outline-sample.pdf"; sourceTree = "<group>"; };
+		E19E2D8B42926787510A2AF4 /* UniformTypeIdentifiers.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UniformTypeIdentifiers.framework; path = System/Library/Frameworks/UniformTypeIdentifiers.framework; sourceTree = SDKROOT; };
+		E4954354A9C904077CC1EE26 /* PDFAnnotationExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFAnnotationExporter.swift; sourceTree = "<group>"; };
+		E5E671AA92C421256CD44429 /* PDFKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PDFKit.framework; path = System/Library/Frameworks/PDFKit.framework; sourceTree = SDKROOT; };
+		E642E5D24338A1C71413D97F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E76396C801EFA4DE6B053C09 /* PDFCraftTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFCraftTests.swift; sourceTree = "<group>"; };
+		FA761AE8194F51E05D7A4D36 /* AnnotationStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnnotationStore.swift; sourceTree = "<group>"; };
+		FC1969877287D25A0223EF80 /* DrawingTool.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawingTool.swift; sourceTree = "<group>"; };
+		FC97FF9B7F80E817D7CBEF26 /* TestPDFGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestPDFGenerator.swift; sourceTree = "<group>"; };
+		FF2CD78912116BD17DBA97CC /* AtomicFileStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtomicFileStore.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8B117E5F4E4D36D72F8055BA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				89D1A39B694303742D99F59E /* PDFKit.framework in Frameworks */,
+				58940D6E8EAC02905AE54623 /* PencilKit.framework in Frameworks */,
+				9E210EFFDAD9F825A6DE3B58 /* UniformTypeIdentifiers.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		138444C1EC047C44E596A604 /* PDFCraftUITests */ = {
+			isa = PBXGroup;
+			children = (
+				015998261C5775D25A1378D7 /* PDFCraftUITests.swift */,
+			);
+			path = PDFCraftUITests;
+			sourceTree = "<group>";
+		};
+		1AFB0FCB6F7D34B6C985E7D7 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E642E5D24338A1C71413D97F /* Assets.xcassets */,
+				8206191F7D28D18F5C08A933 /* Info.plist */,
+				E7F0D558CD4D102BE71061FD /* Localizable.strings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		22C18A5E852393B1C30EC259 /* Reader */ = {
+			isa = PBXGroup;
+			children = (
+				4C9A5D906932C50EA266F35F /* PDFKitReaderView.swift */,
+				266E496FEE6182309E2C7E3E /* ReaderView.swift */,
+				55DFD975A5E8D9131CDACCB0 /* ReaderViewModel.swift */,
+				75DE38561D18CC591F707443 /* TextEditorSheet.swift */,
+			);
+			path = Reader;
+			sourceTree = "<group>";
+		};
+		2B72377426C11CEC925AFCC3 /* Fixtures */ = {
+			isa = PBXGroup;
+			children = (
+				D0F782D908DE8068F30D5206 /* outline-sample.pdf */,
+			);
+			path = Fixtures;
+			sourceTree = "<group>";
+		};
+		3C011DD1B20E2E428AD6F490 /* PDFCraftTests */ = {
+			isa = PBXGroup;
+			children = (
+				E76396C801EFA4DE6B053C09 /* PDFCraftTests.swift */,
+				FC97FF9B7F80E817D7CBEF26 /* TestPDFGenerator.swift */,
+				2B72377426C11CEC925AFCC3 /* Fixtures */,
+			);
+			path = PDFCraftTests;
+			sourceTree = "<group>";
+		};
+		433403DB6F80F3D945487ED6 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				348865821F951E9BA295A850 /* AnnotationDocument.swift */,
+				83F60102F9030AEB6F2FDD9A /* DocumentRecord.swift */,
+				FC1969877287D25A0223EF80 /* DrawingTool.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		55604B9BD3E0491FA82BE785 /* PDFCraft */ = {
+			isa = PBXGroup;
+			children = (
+				CB32D6CA8A11445671667CE6 /* Annotations */,
+				C7CF618C3D2BAD34EC245AE5 /* App */,
+				6E232F3A1A4FFE52B6991FD3 /* Library */,
+				433403DB6F80F3D945487ED6 /* Models */,
+				22C18A5E852393B1C30EC259 /* Reader */,
+				1AFB0FCB6F7D34B6C985E7D7 /* Resources */,
+				7AB0E456640EFE648F0FF092 /* Services */,
+			);
+			path = PDFCraft;
+			sourceTree = "<group>";
+		};
+		6A0672A6318B903FAA355B56 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E5E671AA92C421256CD44429 /* PDFKit.framework */,
+				3D3A3BFFEAC467775725F6FF /* PencilKit.framework */,
+				E19E2D8B42926787510A2AF4 /* UniformTypeIdentifiers.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		6E232F3A1A4FFE52B6991FD3 /* Library */ = {
+			isa = PBXGroup;
+			children = (
+				AC96D5AFC9EDECD5AF0826AF /* DocumentPicker.swift */,
+				BD742E6A076BF323D80797AB /* LibraryView.swift */,
+			);
+			path = Library;
+			sourceTree = "<group>";
+		};
+		7045BAC3492FBB00F7718FD2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				969FFEBE9918BD6ED23DE3B1 /* PDFCraft.app */,
+				17CB6F1FEF2EE6D65A53D6F7 /* PDFCraftTests.xctest */,
+				263E824E1A4C9782317523D6 /* PDFCraftUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7AB0E456640EFE648F0FF092 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				FA761AE8194F51E05D7A4D36 /* AnnotationStore.swift */,
+				FF2CD78912116BD17DBA97CC /* AtomicFileStore.swift */,
+				03AF6F509D22D21E16151F02 /* DocumentLibraryStore.swift */,
+				E4954354A9C904077CC1EE26 /* PDFAnnotationExporter.swift */,
+				76FE4B9CA7F0231A4B75422B /* ThumbnailGenerator.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		C7CF618C3D2BAD34EC245AE5 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				6092DDC9AC162BC98D96B3F8 /* PDFCraftApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		CB32D6CA8A11445671667CE6 /* Annotations */ = {
+			isa = PBXGroup;
+			children = (
+				50CACBC5AB9E005A7879BDA2 /* PageCoordinateMapper.swift */,
+				9197ADD936C8572FEF0DF153 /* PencilCanvasView.swift */,
+				733059DB80C0661B2960AA83 /* PKDrawingPDFConverter.swift */,
+			);
+			path = Annotations;
+			sourceTree = "<group>";
+		};
+		D1BAE6EC16BBC65C74A0D9F0 = {
+			isa = PBXGroup;
+			children = (
+				55604B9BD3E0491FA82BE785 /* PDFCraft */,
+				3C011DD1B20E2E428AD6F490 /* PDFCraftTests */,
+				138444C1EC047C44E596A604 /* PDFCraftUITests */,
+				6A0672A6318B903FAA355B56 /* Frameworks */,
+				7045BAC3492FBB00F7718FD2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		033EAC8F4F71F00363F0D9A7 /* PDFCraftUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1694BCDE5B225BD078C3FED /* Build configuration list for PBXNativeTarget "PDFCraftUITests" */;
+			buildPhases = (
+				D6BEC1BD34A95DB217FC804E /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AAEBF97F81A5A80A3D219BD3 /* PBXTargetDependency */,
+			);
+			name = PDFCraftUITests;
+			packageProductDependencies = (
+			);
+			productName = PDFCraftUITests;
+			productReference = 263E824E1A4C9782317523D6 /* PDFCraftUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		08BFE3AEBDC3CD73FB68890E /* PDFCraftTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D469870979D55998BBF513EC /* Build configuration list for PBXNativeTarget "PDFCraftTests" */;
+			buildPhases = (
+				4237C8B9273FD3D3A71EB46D /* Sources */,
+				0B6102B07CEAB8A2321EF1B9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				54A638A7418F8BD5B3607048 /* PBXTargetDependency */,
+			);
+			name = PDFCraftTests;
+			packageProductDependencies = (
+			);
+			productName = PDFCraftTests;
+			productReference = 17CB6F1FEF2EE6D65A53D6F7 /* PDFCraftTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		AC6B39FC5ADF74B5E5505E83 /* PDFCraft */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0302347C09BAF7698107F997 /* Build configuration list for PBXNativeTarget "PDFCraft" */;
+			buildPhases = (
+				29BE938B0DC2C6E5515028AC /* Sources */,
+				9BB91E79D5C8FABBDE72B2CB /* Resources */,
+				8B117E5F4E4D36D72F8055BA /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PDFCraft;
+			packageProductDependencies = (
+			);
+			productName = PDFCraft;
+			productReference = 969FFEBE9918BD6ED23DE3B1 /* PDFCraft.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C60398D983E20388D6D5BAB6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					033EAC8F4F71F00363F0D9A7 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+						TestTargetID = AC6B39FC5ADF74B5E5505E83;
+					};
+					08BFE3AEBDC3CD73FB68890E = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					AC6B39FC5ADF74B5E5505E83 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 1D5EBC859D643FA3F98A170D /* Build configuration list for PBXProject "PDFCraft" */;
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				"zh-Hans",
+			);
+			mainGroup = D1BAE6EC16BBC65C74A0D9F0;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7045BAC3492FBB00F7718FD2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AC6B39FC5ADF74B5E5505E83 /* PDFCraft */,
+				08BFE3AEBDC3CD73FB68890E /* PDFCraftTests */,
+				033EAC8F4F71F00363F0D9A7 /* PDFCraftUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0B6102B07CEAB8A2321EF1B9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B6508F54B093158A8E72A61F /* outline-sample.pdf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9BB91E79D5C8FABBDE72B2CB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				622BD4A6F4AAF5A4C19FF944 /* Assets.xcassets in Resources */,
+				7B0FCA081404CF5535D225CF /* Localizable.strings in Resources */,
+				778604FAF0B517F29534E75E /* outline-sample.pdf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		29BE938B0DC2C6E5515028AC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A6B23B6CC5800B91FD7DC9CE /* AnnotationDocument.swift in Sources */,
+				05B9CDA778E702B7C0115901 /* AnnotationStore.swift in Sources */,
+				1044D8D897E4C6CEBADC9C62 /* AtomicFileStore.swift in Sources */,
+				D3104FDAA2083B1A9FBD983E /* DocumentLibraryStore.swift in Sources */,
+				89338EA2F5DAF129D1D154C6 /* DocumentPicker.swift in Sources */,
+				C219A5A084A73EA39620FBBA /* DocumentRecord.swift in Sources */,
+				D45749D50BB696EA68775F9D /* DrawingTool.swift in Sources */,
+				0CAE6FDA2B43DF6DE352F097 /* LibraryView.swift in Sources */,
+				55FD30BACEC7A016B256BEB1 /* PDFAnnotationExporter.swift in Sources */,
+				EA71B8CD6AB3C6C87F0F7B10 /* PDFCraftApp.swift in Sources */,
+				2FC1F062847643FE1C5961DD /* PDFKitReaderView.swift in Sources */,
+				D1085FCCDE8DDB4FB98F4002 /* PKDrawingPDFConverter.swift in Sources */,
+				79131E4AF45365BC4BBEA640 /* PageCoordinateMapper.swift in Sources */,
+				06B6CA7D719FAB4978A67F45 /* PencilCanvasView.swift in Sources */,
+				B4B3B42D18931896C2CC483E /* ReaderView.swift in Sources */,
+				A3E7A5A06C7D6DB1D6343BDB /* ReaderViewModel.swift in Sources */,
+				A7B7F962238322275EC23F58 /* TextEditorSheet.swift in Sources */,
+				29197F9F47013188AC2F4E66 /* ThumbnailGenerator.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4237C8B9273FD3D3A71EB46D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2F26618227920327FBD2CD16 /* PDFCraftTests.swift in Sources */,
+				D04A3B539CF9CED520394F73 /* TestPDFGenerator.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D6BEC1BD34A95DB217FC804E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3A04DED017CC1331D80728E8 /* PDFCraftUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		54A638A7418F8BD5B3607048 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AC6B39FC5ADF74B5E5505E83 /* PDFCraft */;
+			targetProxy = ECD59AB9696A2013CC106299 /* PBXContainerItemProxy */;
+		};
+		AAEBF97F81A5A80A3D219BD3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AC6B39FC5ADF74B5E5505E83 /* PDFCraft */;
+			targetProxy = 37B60F57262EBD4CD66A1352 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		E7F0D558CD4D102BE71061FD /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				1FB41D56FF4E20A43AD741C0 /* en */,
+				1287C83D6017D42AD4ECC302 /* zh-Hans */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		1281B151E52E1FCDD99056CA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.pdfcraft.ipad.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 2;
+				TEST_TARGET_NAME = PDFCraft;
+			};
+			name = Debug;
+		};
+		4198F32AC7C52CB00ED03BD3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PDFCraft/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PDFCraft;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.pdfcraft.ipad;
+				PRODUCT_NAME = PDFCraft;
+				SDKROOT = iphoneos;
+				SUPPORTED_INTERFACE_ORIENTATIONS = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		7187BEA78B12D99C291B4C9C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PDFCraft/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PDFCraft;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.pdfcraft.ipad;
+				PRODUCT_NAME = PDFCraft;
+				SDKROOT = iphoneos;
+				SUPPORTED_INTERFACE_ORIENTATIONS = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+		AF6F401B5B0865CA3512F709 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.pdfcraft.ipad.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 2;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PDFCraft.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PDFCraft";
+			};
+			name = Debug;
+		};
+		BD4F43A472B60230AD1FBD9C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.pdfcraft.ipad.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 2;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PDFCraft.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PDFCraft";
+			};
+			name = Release;
+		};
+		CFABC0394F506E4DD3495D3E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		D5C67155AC4AC630C16C78AF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+		E38E2C1281326E7B0166BD0F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.pdfcraft.ipad.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 2;
+				TEST_TARGET_NAME = PDFCraft;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0302347C09BAF7698107F997 /* Build configuration list for PBXNativeTarget "PDFCraft" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4198F32AC7C52CB00ED03BD3 /* Debug */,
+				7187BEA78B12D99C291B4C9C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		1D5EBC859D643FA3F98A170D /* Build configuration list for PBXProject "PDFCraft" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CFABC0394F506E4DD3495D3E /* Debug */,
+				D5C67155AC4AC630C16C78AF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A1694BCDE5B225BD078C3FED /* Build configuration list for PBXNativeTarget "PDFCraftUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1281B151E52E1FCDD99056CA /* Debug */,
+				E38E2C1281326E7B0166BD0F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D469870979D55998BBF513EC /* Build configuration list for PBXNativeTarget "PDFCraftTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF6F401B5B0865CA3512F709 /* Debug */,
+				BD4F43A472B60230AD1FBD9C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C60398D983E20388D6D5BAB6 /* Project object */;
+}
